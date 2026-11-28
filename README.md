@@ -30,7 +30,7 @@ I'm **Ezequiel Salazar**, a Computer Systems Engineering student and software de
 
 I enjoy transforming ideas into functional digital experiences, combining **clean interfaces, scalable architectures, and modern technologies**.
 
-My interests include Full Stack development, mobile applications, artificial intelligence, cloud computing, and open-source software.
+My interests include Full Stack development, mobile applications, artificial intelligence, cloud computing, andl open-source software.
 
 - Building web and mobile applications with real-world impact.
 - Exploring AI integration and modern backend architectures.
