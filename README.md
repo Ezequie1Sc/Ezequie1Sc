@@ -133,7 +133,6 @@ AI-powered outdoor adventure platform with personalized missions, achievements, 
 </td>
 </tr>
 </table>
-
 <div align="center">
 
 <a href="https://github.com/Ezequie1Sc?tab=repositories">
