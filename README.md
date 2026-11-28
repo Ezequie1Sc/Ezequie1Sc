@@ -178,7 +178,6 @@ My journey includes contributions to open-source projects, participation in deve
 </div>
 
 <br/>
-
 **Communities & Activities**
 
 - Open Source Contributions
