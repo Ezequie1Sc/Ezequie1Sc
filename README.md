@@ -342,8 +342,6 @@ A collection of digital badges earned through open-source contributions, technic
   <br/><br/>
 
   <sub>Designed with intention. Built with curiosity.</sub>
-
   <br/>
   <sub>© 2026 Ezequiel Salazar</sub>
-
 </div>
