@@ -50,7 +50,6 @@ I'm particularly interested in full-stack development, mobile applications, arti
 - Continuously learning and improving my engineering skills.
 
 <br/>
-
 ## Technical Toolkit
 
 <table>
