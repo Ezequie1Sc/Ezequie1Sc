@@ -115,7 +115,6 @@ An interactive climate exploration platform combining 3D Earth visualization wit
 <code>NASA POWER</code>
 
 <br/><br/>
-
 <a href="https://github.com/Ezequie1Sc/EarthTrend-NASA-2026">
   <img src="https://img.shields.io/badge/Source_Code-18181B?style=flat-square&logo=github&logoColor=white" alt="Source code" />
 </a>
