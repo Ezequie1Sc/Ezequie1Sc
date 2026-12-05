@@ -359,17 +359,7 @@ Sharing technical knowledge, development experiences, open-source contributions,
 
 ## Hackathons & Developer Events
 
-Building meaningful solutions through international collaboration, innovation, and technology.
-
-| Event | Project / Activity | Year |
-| :--- | :--- | :---: |
-| NASA International Space Apps Challenge | EarthTrend — Team Feynman | 2026 |
-| Hackathon TUP — Argentina | Expresa — Sign Language Recognition | 2026 |
-| Cloudinary Hackathon | RAÍCES — Discover Campeche | 2026 |
-| Presage SmartSpectra SDK Challenge | PulseFlow | 2026 |
-| MLH Global Hack Week | Builders Edition | 2026 |
-| Hacktoberfest | Open Source Contributions | 2026 |
-| DevFest Campeche | Developer Community Event | 2026 |
+I actively participate in international hackathons, developer challenges, and technology events, collaborating with global communities to build innovative solutions, strengthen my technical skills, and explore emerging technologies.
 
 <div align="center">
 
