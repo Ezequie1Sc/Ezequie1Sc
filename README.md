@@ -266,34 +266,17 @@ An accessibility-focused application exploring real-time Argentine Sign Language
 
 ## Open Source Contributions
 
-I believe open-source software is one of the most powerful ways to learn, collaborate, and contribute to the global developer ecosystem.
+I actively contribute to the global open-source ecosystem, collaborating with international developer communities and supporting the continuous improvement of open-source software.
 
-My contributions include SDK improvements, technical documentation, SQL example validation, and collaboration with international open-source communities.
+My experience includes software development, technical documentation, code validation, and collaborative problem-solving.
 
-<div align="center">
-
-  <img src="https://img.shields.io/badge/Dapr-0D2192?style=for-the-badge&logo=dapr&logoColor=white" alt="Dapr" />
-  <img src="https://img.shields.io/badge/Apache_Doris-2864DC?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Doris" />
-  <img src="https://img.shields.io/badge/Oh_My_Posh-18181B?style=for-the-badge&logo=gnubash&logoColor=white" alt="Oh My Posh" />
-  <img src="https://img.shields.io/badge/Mautic-4E5E9E?style=for-the-badge&logo=mautic&logoColor=white" alt="Mautic" />
-
-</div>
-
-<br/>
-
-| Project | Contribution | Pull Request |
-| :--- | :--- | :--- |
-| [Dapr JavaScript SDK](https://github.com/dapr/js-sdk) | JavaScript SDK improvements | [#848](https://github.com/dapr/js-sdk/pull/848) |
-| [Dapr Documentation](https://github.com/dapr/docs) | Technical documentation | [#5283](https://github.com/dapr/docs/pull/5283) |
-| [Apache Doris](https://github.com/apache/doris-website) | SQL documentation and example validation | [#4424](https://github.com/apache/doris-website/pull/4424) |
-| [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh) | Documentation improvements | [Repository](https://github.com/JanDeDobbeleer/oh-my-posh) |
-| [Mautic](https://github.com/mautic/mautic-community-handbook) | Community handbook documentation | [#456](https://github.com/mautic/mautic-community-handbook/pull/456) |
+I believe in building technology through collaboration, transparency, and shared knowledge.
 
 <div align="center">
 
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AEzequie1Sc">
-    <img src="https://img.shields.io/badge/View_My_Contributions-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Open source contributions" />
-  </a>
+  <img src="https://img.shields.io/badge/Open_Source-Contributor-18181B?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source Contributor" />
+  <img src="https://img.shields.io/badge/Global-Developer_Community-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Global Developer Community" />
+  <img src="https://img.shields.io/badge/Hacktoberfest-2026-DAF0E1?style=for-the-badge&logo=hacktoberfest&logoColor=183D3D" alt="Hacktoberfest 2026" />
 
 </div>
 
@@ -598,7 +581,7 @@ A growing collection of digital badges earned through open-source contributions,
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=Ezequie1Sc&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" width="49%" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ezequie1Sc&show_icons=true&hide=prs&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" width="49%" alt="GitHub statistics" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ezequie1Sc&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="49%" alt="Most used languages" />
 
   <br/><br/>
@@ -611,7 +594,7 @@ A growing collection of digital badges earned through open-source contributions,
 
   <br/><br/>
 
-  <img src="https://github-trophies.devomb.com/?username=Ezequie1Sc&theme=darkhub&no-frame=true&no-bg=true&column=6" width="100%" alt="GitHub trophies" />
+  <img src="https://github-trophies.devomb.com/?username=Ezequie1Sc&theme=darkhub&no-frame=true&no-bg=true&column=6&no-title=PullRequest" width="100%" alt="GitHub trophies" />
 
 </div>
 
