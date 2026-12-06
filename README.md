@@ -181,7 +181,6 @@ A business management platform for collectible stores, featuring inventory, sale
 <code>AI</code>
 
 <br/><br/>
-
 <a href="https://collectify-7xcu.vercel.app/">
   <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" />
 </a>
