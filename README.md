@@ -8,7 +8,6 @@
   <p>
     <strong>Full Stack Developer · Open Source Contributor · Cloudinary Creator</strong>
   </p>
-
   <p>
     Computer Systems Engineering Student<br/>
     Mexico
