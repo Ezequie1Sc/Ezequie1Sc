@@ -108,110 +108,8 @@ Beyond software development, I contribute to international open-source projects,
 
 <br/>
 
-## Selected Work
 
-A selection of projects exploring software engineering, interactive experiences, artificial intelligence, and real-world problem solving.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-<h3>01 — EarthTrend NASA</h3>
-
-An interactive climate exploration platform combining 3D Earth visualization with scientific environmental data.
-
-<sub><strong>NASA SPACE APPS CHALLENGE</strong></sub>
-
-<br/><br/>
-
-<code>Angular</code>
-<code>Three.js</code>
-<code>FastAPI</code>
-<code>NASA POWER</code>
-
-<br/><br/>
-
-<a href="https://github.com/Ezequie1Sc/EarthTrend-NASA-2026">
-  <img src="https://img.shields.io/badge/Source_Code-18181B?style=flat-square&logo=github&logoColor=white" alt="Source code" />
-</a>
-<a href="https://earth-trend-nasa.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 — Jobly</h3>
-
-A technology-focused job discovery platform with advanced search, filtering, and AI-powered assistance.
-
-<sub><strong>FULL-STACK APPLICATION</strong></sub>
-
-<br/><br/>
-
-<code>Angular</code>
-<code>Python</code>
-<code>FastAPI</code>
-<code>AI</code>
-
-<br/><br/>
-
-<a href="https://jobly-jobs.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 — Collectify</h3>
-
-A business management platform for collectible stores, featuring inventory, sales, supplier management, and analytics.
-
-<sub><strong>BUSINESS MANAGEMENT</strong></sub>
-
-<br/><br/>
-
-<code>Angular</code>
-<code>FastAPI</code>
-<code>PostgreSQL</code>
-<code>AI</code>
-
-<br/><br/>
-<a href="https://collectify-7xcu.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 — Ruta Viva AI</h3>
-
-An AI-powered outdoor adventure platform featuring personalized missions, achievements, and exploration challenges.
-
-<sub><strong>AI-POWERED EXPERIENCE</strong></sub>
-
-<br/><br/>
-
-<code>Angular</code>
-<code>FastAPI</code>
-<code>OpenRouter</code>
-
-<br/><br/>
-
-<a href="https://ruta-viva-ai-hbdn.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>05 — Cloudinary Image Lab</h3>
-
-An interactive educational project demonstrating responsive images, media transformations, compression, and image optimization for modern web applications.
+project demonstrating responsive images, media transformations, compression, and image optimization for modern web applications.
 
 <sub><strong>CLOUDINARY CREATORS COMMUNITY</strong></sub>
 
@@ -223,43 +121,6 @@ An interactive educational project demonstrating responsive images, media transf
 <code>Web Performance</code>
 
 <br/><br/>
-
-<a href="https://github.com/Ezequie1Sc/cloudinary-image-lab">
-  <img src="https://img.shields.io/badge/Source_Code-18181B?style=flat-square&logo=github&logoColor=white" alt="Source code" />
-</a>
-<a href="https://dev.to/ezequie1sc/stop-serving-heavy-images-a-developers-guide-to-cloudinary-and-angular-4ho7">
-  <img src="https://img.shields.io/badge/Read_Article-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Technical article" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>06 — Expresa</h3>
-
-An accessibility-focused application exploring real-time Argentine Sign Language recognition through computer vision and pattern recognition.
-
-<sub><strong>HACKATHON TUP 2026</strong></sub>
-
-<br/><br/>
-
-<code>Angular</code>
-<code>TypeScript</code>
-<code>MediaPipe</code>
-<code>Computer Vision</code>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-  <a href="https://github.com/Ezequie1Sc?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects" />
-  </a>
-
-</div>
-
-<br/>
 
 ## Open Source Contributions
 
