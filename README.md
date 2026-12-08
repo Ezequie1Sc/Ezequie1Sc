@@ -38,7 +38,6 @@
   <img src="https://komarev.com/ghpvc/?username=Ezequie1Sc&label=Profile%20views&color=2563EB&style=flat-square" alt="Profile views" />
 
 </div>
-
 <br/>
 
 ## About
