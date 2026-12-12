@@ -232,7 +232,6 @@ A growing collection of digital badges earned through open-source contributions,
     Open to professional opportunities, meaningful collaborations,<br/>
     open-source initiatives, and challenging software projects.
   </p>
-
   <br/>
 
   <a href="https://ezequieel-dev.vercel.app/">Portfolio</a>
