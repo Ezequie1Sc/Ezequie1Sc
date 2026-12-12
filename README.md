@@ -233,7 +233,6 @@ A growing collection of digital badges earned through open-source contributions,
     open-source initiatives, and challenging software projects.
   </p>
   <br/>
-
   <a href="https://ezequieel-dev.vercel.app/">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ezequiel-salazar-194975340/">LinkedIn</a>
