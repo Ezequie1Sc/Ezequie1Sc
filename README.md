@@ -227,7 +227,6 @@ A growing collection of digital badges earned through open-source contributions,
 <div align="center">
 
   <h3>Building software. Sharing knowledge. Creating impact.</h3>
-
   <p>
     Open to professional opportunities, meaningful collaborations,<br/>
     open-source initiatives, and challenging software projects.
