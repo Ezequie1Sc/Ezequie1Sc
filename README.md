@@ -23,7 +23,6 @@
   <a href="mailto:ezequielsc017@gmail.com">
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-
   <br/><br/>
 
   <img src="https://img.shields.io/badge/Cloudinary-Creator-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary Creator" />
