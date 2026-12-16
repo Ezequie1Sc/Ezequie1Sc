@@ -11,7 +11,6 @@
     Computer Systems Engineering Student<br/>
     Mexico
   </p>
-
   <a href="https://ezequieel-dev.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
