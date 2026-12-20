@@ -101,7 +101,6 @@ Beyond software development, I contribute to international open-source projects,
     </td>
   </tr>
 </table>
-
 <br/>
 project demonstrating responsive images, media transformations, compression, and image optimization for modern web applications.
 
