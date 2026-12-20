@@ -216,7 +216,6 @@ A growing collection of digital badges earned through open-source contributions,
 </div>
 
 <br/>
-
 ## Let's Connect
 
 <div align="center">
