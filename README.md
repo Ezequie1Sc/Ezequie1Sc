@@ -3,7 +3,6 @@
 
   <img src="./assets/banner2.png" width="100%" alt="Ezequiel Salazar — Software Developer" />
   <h1>Ezequiel Salazar</h1>
-
   <p>
     <strong>Full Stack Developer · Open Source Contributor · Cloudinary Creator</strong>
   </p>
