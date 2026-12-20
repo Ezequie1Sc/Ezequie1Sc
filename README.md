@@ -102,7 +102,6 @@ Beyond software development, I contribute to international open-source projects,
 </table>
 <br/>
 project demonstrating responsive images, media transformations, compression, and image optimization for modern web applications.
-
 <sub><strong>CLOUDINARY CREATORS COMMUNITY</strong></sub>
 <br/><br/>
 
