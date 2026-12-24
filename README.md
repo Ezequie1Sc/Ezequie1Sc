@@ -175,7 +175,6 @@ A growing collection of digital badges earned through open-source contributions,
   </a>
 
   <br/><br/>
-
   <a href="https://holopin.io/@ezequieldevsc">
     <img src="https://img.shields.io/badge/Holopin-View_My_Badges-18181B?style=for-the-badge&logoColor=white" alt="Holopin profile" />
   </a>
