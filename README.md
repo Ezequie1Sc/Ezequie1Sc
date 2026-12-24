@@ -158,7 +158,6 @@ Recognition earned through open-source contributions, developer challenges, and 
   <a href="https://www.holopin.io/userbadge/cmx474ssg0001la07q30oqyys">
     <img src="https://img.shields.io/badge/Apache_Doris-Community_Badge-2864DC?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Doris Community Badge" />
   </a>
-
   <a href="https://dev.to/ezequie1sc">
     <img src="https://img.shields.io/badge/Hacktoberfest-Completionist-DAF0E1?style=for-the-badge&logo=hacktoberfest&logoColor=183D3D" alt="Hacktoberfest Completionist" />
   </a>
