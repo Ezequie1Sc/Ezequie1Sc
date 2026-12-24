@@ -112,7 +112,6 @@ project demonstrating responsive images, media transformations, compression, and
 <br/><br/>
 
 ## Open Source Contributions
-
 I actively contribute to the global open-source ecosystem, collaborating with international developer communities and supporting the continuous improvement of open-source software.
 
 My experience includes software development, technical documentation, code validation, and collaborative problem-solving.
