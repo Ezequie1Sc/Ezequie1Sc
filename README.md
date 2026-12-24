@@ -162,7 +162,6 @@ Recognition earned through open-source contributions, developer challenges, and 
   </a>
 
 </div>
-
 <br/>
 
 ## Digital Badges & Credentials
