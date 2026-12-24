@@ -23,7 +23,6 @@
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <br/><br/>
-
   <img src="https://img.shields.io/badge/Cloudinary-Creator-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary Creator" />
   <img src="https://img.shields.io/badge/Open_Source-Contributor-18181B?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source Contributor" />
   <img src="https://img.shields.io/badge/GitHub-Education-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Education" />
