@@ -41,7 +41,6 @@ I'm a Full Stack Developer and Computer Systems Engineering student based in Mex
 
 My primary stack combines Angular, FastAPI, and PostgreSQL, with a strong interest in software architecture, interface design, and scalable backend systems.
 Beyond software development, I contribute to international open-source projects, participate in global hackathons, and create technical content as a member of the Cloudinary Creators Community.
-
 - Building modern web applications and scalable backend services.
 - Designing accessible and thoughtful digital experiences.
 - Contributing to international open-source projects.
