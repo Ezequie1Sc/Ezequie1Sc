@@ -204,7 +204,6 @@ A growing collection of digital badges earned through open-source contributions,
   <br/><br/>
 
   <img src="https://github-trophies.devomb.com/?username=Ezequie1Sc&theme=darkhub&no-frame=true&no-bg=true&column=6&no-title=PullRequest" width="100%" alt="GitHub trophies" />
-
 </div>
 <br/>
 ## Let's Connect
