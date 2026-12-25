@@ -200,7 +200,6 @@ A growing collection of digital badges earned through open-source contributions,
   <br/><br/>
 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ezequie1Sc&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=2563EB&hide_border=true" width="100%" alt="GitHub contribution activity" />
-
   <br/><br/>
 
   <img src="https://github-trophies.devomb.com/?username=Ezequie1Sc&theme=darkhub&no-frame=true&no-bg=true&column=6&no-title=PullRequest" width="100%" alt="GitHub trophies" />
