@@ -208,7 +208,6 @@ A growing collection of digital badges earned through open-source contributions,
 <br/>
 ## Let's Connect
 <div align="center">
-
   <h3>Building software. Sharing knowledge. Creating impact.</h3>
   <p>
     Open to professional opportunities, meaningful collaborations,<br/>
