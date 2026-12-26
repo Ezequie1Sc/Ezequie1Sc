@@ -1,6 +1,5 @@
 
 <div align="center">
-
   <img src="./assets/banner2.png" width="100%" alt="Ezequiel Salazar — Software Developer" />
   <h1>Ezequiel Salazar</h1>
   <p>
