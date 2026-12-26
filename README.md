@@ -131,7 +131,6 @@ I believe in building technology through collaboration, transparency, and shared
 Recognition earned through open-source contributions, developer challenges, and community participation.
 
 <div align="center">
-
   <table>
     <tr>
       <td align="center" width="220">
