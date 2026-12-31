@@ -108,7 +108,6 @@ project demonstrating responsive images, media transformations, compression, and
 <code>Web Performance</code>
 
 <br/><br/>
-
 ## Open Source Contributions
 I actively contribute to the global open-source ecosystem, collaborating with international developer communities and supporting the continuous improvement of open-source software.
 
