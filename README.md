@@ -50,7 +50,6 @@ Beyond software development, I contribute to international open-source projects,
 <br/>
 
 ## Technical Toolkit
-
 <table>
   <tr>
     <td width="190"><strong>Frontend</strong></td>
